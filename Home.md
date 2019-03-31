@@ -1,0 +1,1 @@
+En el taller 0 usamos las funciones basicas de git, y hicimos un glosario con terminos basicos.
